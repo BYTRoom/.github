@@ -1,12 +1,14 @@
-# BytRoom
-
-Thoughtful little tools that make space for better work.
-
-BytRoom brings everyday tools together in a simple corner of your desktop. The project is currently under development.
-
-### Explore
-
-- [BytRoom for macOS](https://github.com/BYTRoom/bytroom-macos)
-- [BytRoom for Windows](https://github.com/BYTRoom/bytroom-windows)
-- [Website](https://github.com/BYTRoom/bytroom-website)
-- [Documentation](https://github.com/BYTRoom/bytroom-docs)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BYTRoom/.github/main/profile/assets/Logo.png" />
+    <img src="https://raw.githubusercontent.com/BYTRoom/.github/main/profile/assets/Logo-dark.png" width="112" alt="BytRoom logo" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BYTRoom/.github/main/profile/assets/Text.png" />
+    <img src="https://raw.githubusercontent.com/BYTRoom/.github/main/profile/assets/Text-dark.png" width="260" alt="BytRoom" />
+  </picture>
+  <br />
+  <img src="https://raw.githubusercontent.com/BYTRoom/.github/main/profile/assets/motion.svg" width="460" alt="" />
+  <p>A little more room to think.</p>
+</div>

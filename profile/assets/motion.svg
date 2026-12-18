@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="48" viewBox="0 0 680 48" role="img" aria-label="Decorative animation">
+  <style>
+    .dot{fill:#b6d4ca;opacity:.28;animation:breathe 3.6s ease-in-out infinite}
+    .two{animation-delay:.4s}.three{animation-delay:.8s}
+    @keyframes breathe{0%,100%{opacity:.25}50%{opacity:.95}}
+    @media (prefers-reduced-motion:reduce){.dot{animation:none;opacity:.6}}
+  </style>
+  <path d="M160 24h140M380 24h140" stroke="#93a8a1" stroke-opacity=".3"/>
+  <circle class="dot" cx="322" cy="24" r="3"/>
+  <circle class="dot two" cx="340" cy="24" r="3"/>
+  <circle class="dot three" cx="358" cy="24" r="3"/>
+</svg>
